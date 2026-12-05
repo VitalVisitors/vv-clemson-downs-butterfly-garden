@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-04",
+ "clip_sec": 3.0,
+ "style": 5,
+ "order": [
+  "Carolina Wren",
+  "Carolina Wren",
+  "Carolina Wren",
+  "Carolina Wren",
+  "Carolina Wren",
+  "Red-bellied Woodpecker",
+  "Red-bellied Woodpecker"
+ ],
+ "clips": [
+  "2026/12/thryothorus_ludovicianus_75p_20261204T070756Z.flac",
+  "2026/12/thryothorus_ludovicianus_91p_20261204T081748Z.flac",
+  "2026/12/thryothorus_ludovicianus_85p_20261204T081803Z.flac",
+  "2026/12/thryothorus_ludovicianus_98p_20261204T081829Z.flac",
+  "2026/12/thryothorus_ludovicianus_93p_20261204T081835Z.flac",
+  "2026/12/melanerpes_carolinus_91p_20261204T085133Z.flac",
+  "2026/12/melanerpes_carolinus_83p_20261204T091620Z.flac"
+ ]
+}
