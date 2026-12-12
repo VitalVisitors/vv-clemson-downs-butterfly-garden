@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-11",
+ "clip_sec": 3.0,
+ "style": 5,
+ "order": [
+  "Eastern Bluebird",
+  "Eastern Bluebird",
+  "Eastern Bluebird",
+  "Tufted Titmouse",
+  "Tufted Titmouse",
+  "Tufted Titmouse",
+  "Tufted Titmouse"
+ ],
+ "clips": [
+  "2026/12/sialia_sialis_93p_20261211T074722Z.flac",
+  "2026/12/sialia_sialis_80p_20261211T074825Z.flac",
+  "2026/12/sialia_sialis_72p_20261211T075047Z.flac",
+  "2026/12/baeolophus_bicolor_99p_20261211T081443Z.flac",
+  "2026/12/baeolophus_bicolor_97p_20261211T081455Z.flac",
+  "2026/12/baeolophus_bicolor_98p_20261211T081526Z.flac",
+  "2026/12/baeolophus_bicolor_96p_20261211T081541Z.flac"
+ ]
+}

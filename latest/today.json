@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-12",
+ "updated": "2026-12-12T08:05:03",
+ "species": [
+  {
+   "name": "Red-bellied Woodpecker",
+   "sci": "Melanerpes carolinus",
+   "count": 2,
+   "first": "08:01",
+   "times": [
+    "08:01",
+    "08:02"
+   ],
+   "best": [
+    [
+     13,
+     14
+    ],
+    [
+     16,
+     17
+    ]
+   ],
+   "slug": "red-bellied-woodpecker",
+   "mass_g": 69.5,
+   "art": "birds/red-bellied-woodpecker.webp"
+  }
+ ],
+ "hourly": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ]
+}
