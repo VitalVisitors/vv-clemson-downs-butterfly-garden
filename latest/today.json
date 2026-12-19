@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-19",
+ "updated": "2026-12-19T11:05:13",
+ "species": [
+  {
+   "name": "Tufted Titmouse",
+   "sci": "Baeolophus bicolor",
+   "count": 5,
+   "first": "09:52",
+   "times": [
+    "09:52",
+    "10:02",
+    "10:51",
+    "10:57"
+   ],
+   "best": [
+    [
+     8,
+     9
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "slug": "tufted-titmouse",
+   "mass_g": 21.6,
+   "art": "birds/tufted-titmouse.webp"
+  },
+  {
+   "name": "Red-bellied Woodpecker",
+   "sci": "Melanerpes carolinus",
+   "count": 3,
+   "first": "09:16",
+   "times": [
+    "09:16",
+    "09:58",
+    "10:29"
+   ],
+   "best": [
+    [
+     9,
+     11
+    ]
+   ],
+   "slug": "red-bellied-woodpecker",
+   "mass_g": 69.5,
+   "art": "birds/red-bellied-woodpecker.webp"
+  },
+  {
+   "name": "Carolina Wren",
+   "sci": "Thryothorus ludovicianus",
+   "count": 3,
+   "first": "10:32",
+   "times": [
+    "10:32",
+    "10:33",
+    "10:44"
+   ],
+   "best": [
+    [
+     10,
+     12
+    ]
+   ],
+   "slug": "carolina-wren",
+   "mass_g": 19.0,
+   "art": "birds/carolina-wren.webp"
+  },
+  {
+   "name": "Red-shouldered Hawk",
+   "sci": "Buteo lineatus",
+   "count": 1,
+   "first": "09:50",
+   "times": [
+    "09:50"
+   ],
+   "best": [
+    [
+     14,
+     15
+    ]
+   ],
+   "slug": "red-shouldered-hawk",
+   "mass_g": 603.7,
+   "art": "birds/red-shouldered-hawk.webp"
+  },
+  {
+   "name": "Brown-headed Nuthatch",
+   "sci": "Sitta pusilla",
+   "count": 1,
+   "first": "10:12",
+   "times": [
+    "10:12"
+   ],
+   "best": [
+    [
+     10,
+     11
+    ]
+   ],
+   "slug": "brown-headed-nuthatch",
+   "mass_g": 10.2,
+   "art": "birds/brown-headed-nuthatch.webp"
+  }
+ ],
+ "hourly": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  4,
+  9,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ]
+}
