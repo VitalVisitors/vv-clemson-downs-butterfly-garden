@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-22",
+ "clip_sec": 3.0,
+ "style": 6,
+ "order": [
+  "Carolina Wren",
+  "Carolina Wren",
+  "Carolina Wren",
+  "Carolina Wren",
+  "Carolina Wren",
+  "Carolina Wren",
+  "Carolina Wren"
+ ],
+ "clips": [
+  "2026/12/thryothorus_ludovicianus_96p_20261222T091306Z.flac",
+  "2026/12/thryothorus_ludovicianus_83p_20261222T091402Z.flac",
+  "2026/12/thryothorus_ludovicianus_94p_20261222T091447Z.flac",
+  "2026/12/thryothorus_ludovicianus_89p_20261222T091607Z.flac",
+  "2026/12/thryothorus_ludovicianus_93p_20261222T091620Z.flac",
+  "2026/12/thryothorus_ludovicianus_86p_20261222T091644Z.flac",
+  "2026/12/thryothorus_ludovicianus_92p_20261222T091709Z.flac"
+ ]
+}
